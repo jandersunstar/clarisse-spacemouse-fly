@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AppCfg Default="false" CfgFormatVersion="1.3" ThisFileVersion="1.0">
+  <CfgProperties>
+    <ID>ID_clarisse</ID>
+    <Name>clarisse</Name>
+    <InheritsFromID>ID_Default_KMJ_Cfg</InheritsFromID>
+  </CfgProperties>
+  <AppInfo>
+    <Signature>
+      <Name>clarisse</Name>
+      <ExecutableName>clarisse.exe</ExecutableName>
+      <Transport>KMJ</Transport>
+    </Signature>
+  </AppInfo>
+  <Devices>
+    <Device>
+      <ID>ID_Standard_3D_Mouse</ID>
+      <CurrentAxisBank>Default</CurrentAxisBank>
+      <AxisBank Default="true">
+        <ID>Default</ID>
+        <Name>STR_DEFAULT_BANK</Name>
+        <!-- The Shelf script reads pitch directly via Windows Raw Input. -->
+        <Axis>
+          <Enabled>false</Enabled>
+          <Input>
+            <ActionID>HIDMultiAxis_Rx</ActionID>
+            <Min>-512</Min>
+            <Max>511</Max>
+          </Input>
+          <Output>
+            <ActionID>HIDMouse_Wheel</ActionID>
+          </Output>
+        </Axis>
+      </AxisBank>
+    </Device>
+  </Devices>
+</AppCfg>
